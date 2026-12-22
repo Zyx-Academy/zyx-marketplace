@@ -6,31 +6,22 @@
   "description": "ZYX plugins for Claude Code",
   "plugins": [
     {
-      "name": "zyx-authoring-mcp",
+      "name": "zyx-prd",
       "source": {
         "source": "github",
-        "repo": "soezyxstt/zyx-authoring-mcp",
+        "repo": "Zyx-Academy/zyx-authoring-mcp",
         "ref": "main"
       },
-      "description": "ZYX Authoring MCP plugin for source-pack, idea-bundle, and product-bundle authoring workflows"
+      "description": "Zyx content and admin operations through MCP"
     },
     {
       "name": "zyx-stg",
       "source": {
         "source": "github",
-        "repo": "soezyxstt/zyx-authoring-mcp",
+        "repo": "Zyx-Academy/zyx-authoring-mcp",
         "ref": "staging"
       },
-      "description": "ZYX Authoring MCP staging plugin for source-pack, idea-bundle, and product-bundle authoring workflows"
-    },
-    {
-      "name": "zyx-content-design",
-      "source": {
-        "source": "github",
-        "repo": "soezyxstt/zyx-content-design",
-        "ref": "main"
-      },
-      "description": "Create and review Zyx visual content with four skills and a shared brand design system."
+      "description": "Zyx staging content and admin operations through MCP"
     }
   ]
 }
