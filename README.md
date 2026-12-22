@@ -1,8 +1,8 @@
-# ZYX Tools Marketplace
+# Zyx Tools Marketplace
 
-Plugin catalog for ZYX tooling across Claude Code and Codex-compatible hosts.
+Plugin catalog for Zyx tooling across Claude Code and Codex-compatible hosts.
 
-This repository publishes marketplace metadata for Zyx authoring and visual content plugins. It does not run an MCP server.
+This repository publishes marketplace metadata for Zyx authoring plugins. It does not run an MCP server.
 
 ## Catalogs
 
@@ -11,15 +11,31 @@ This repository publishes marketplace metadata for Zyx authoring and visual cont
 
 Production and staging variants are available so plugin changes can be tested before promotion.
 
-## Authoring plugin
+## Plugins
 
-The upstream plugin provides:
+| Plugin | Environment | Source branch |
+|---|---|---|
+| `zyx-prd` | Production | `main` |
+| `zyx-stg` | Staging | `staging` |
+
+Both provide these skills. Staging skill names end in `-stg`.
 
 - `zyx-authoring-pipeline`
 - `zyx-source-pack-mcp`
 - `zyx-idea-bundle-mcp`
 - `zyx-product-bundle-mcp`
 - `zyx-question-authoring-mcp`
+- `reference-question-ingest`
+- `zyx-admin-operations`
+- `zyx-blog-mcp`
+- `zyx-content-revisions`
+- `zyx-forms-mcp`
+- `zyx-media-mcp`
+- `zyx-operation-recovery`
+- `zyx-modular-assessment-mcp`
+- `bahasa-ajar`
+- `instructional-language`
+- `visual-teknik`
 
 ## Architecture
 
@@ -27,7 +43,7 @@ The upstream plugin provides:
 Claude / Codex host
        │
        ▼
-ZYX Tools Marketplace
+Zyx Tools Marketplace
        │
        ▼
 zyx-authoring-mcp
@@ -36,26 +52,17 @@ zyx-authoring-mcp
 Remote Zyx Authoring MCP
 ```
 
-Related repository: [`soezyxstt/zyx-authoring-mcp`](https://github.com/soezyxstt/zyx-authoring-mcp)
+Related repository: [`Zyx-Academy/zyx-authoring-mcp`](https://github.com/Zyx-Academy/zyx-authoring-mcp)
 
-## Content design plugin
+## Installation
 
-[Zyx Content Design](https://github.com/soezyxstt/zyx-content-design) provides four skills:
-
-- `zyx-content-pipeline`
-- `zyx-content-brief`
-- `zyx-visual-design`
-- `zyx-design-review`
-
-It bundles a shared brand design system, 108 assets, fonts, React components, and local render/review tools. The plugin uses its own Zyx logo icon and requires no MCP server or API key. Local rendering requires Python and Chromium.
-
-The source repository is public. This marketplace contains metadata and points hosts to the plugin source.
-
-Claude Code installation:
+Claude Code:
 
 ```text
-/plugin marketplace add soezyxstt/zyx-marketplace
-/plugin install zyx-content-design@zyx-tools
+/plugin marketplace add Zyx-Academy/zyx-marketplace
+/plugin install zyx-prd@zyx-tools
 ```
 
-In a Codex-compatible host, add this marketplace and select **Zyx Content Design**. Installation UI depends on the host version.
+Use `zyx-stg@zyx-tools` for staging. In a Codex-compatible host, add this marketplace and select the plugin for the intended environment.
+
+If you installed `zyx-authoring-mcp` or `zyx-authoring-mcp-staging`, uninstall it first, then install `zyx-prd` or `zyx-stg`. Complete the sign-in flow again if the host asks.

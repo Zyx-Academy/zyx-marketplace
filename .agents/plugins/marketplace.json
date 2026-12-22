@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "zyx-authoring-mcp",
+      "name": "zyx-prd",
       "source": {
         "source": "url",
-        "url": "https://github.com/soezyxstt/zyx-authoring-mcp.git",
+        "url": "https://github.com/Zyx-Academy/zyx-authoring-mcp.git",
         "ref": "main"
       },
       "policy": {
@@ -21,24 +21,12 @@
       "name": "zyx-stg",
       "source": {
         "source": "url",
-        "url": "https://github.com/soezyxstt/zyx-authoring-mcp.git",
+        "url": "https://github.com/Zyx-Academy/zyx-authoring-mcp.git",
         "ref": "staging"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
-      "name": "zyx-content-design",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/soezyxstt/zyx-content-design.git",
-        "ref": "main"
-      },
-      "policy": {
-        "installation": "AVAILABLE"
       },
       "category": "Productivity"
     }
